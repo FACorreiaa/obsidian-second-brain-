@@ -1,0 +1,337 @@
+{
+  "main": {
+    "id": "4a346df1279654c8",
+    "type": "split",
+    "children": [
+      {
+        "id": "dad82204c687dfc5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f01f2d8f9ac07b72",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Clippings/I made a Claude Skill that builds app onboarding.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "I made a Claude Skill that builds app onboarding"
+            }
+          },
+          {
+            "id": "080922a213e0abab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "fd14ab3cb28261e8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Clippings/addyosmaniagent-skills Production-grade engineering skills for AI coding agents..md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "addyosmaniagent-skills Production-grade engineering skills for AI coding agents."
+            }
+          },
+          {
+            "id": "e8dae4ef119a8225",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Raw/News/Dan Bilzerian Drops N-Word On TMZ Live  TMZ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dan Bilzerian Drops N-Word On TMZ Live  TMZ"
+            }
+          },
+          {
+            "id": "155ef86611e19f77",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Raw/AI/How to Build a JARVIS Inside Obsidian With Claude Code — The Full Setup From Scratch.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "How to Build a JARVIS Inside Obsidian With Claude Code — The Full Setup From Scratch"
+            }
+          },
+          {
+            "id": "eecb7907a9632577",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Raw/AI/How to Build a JARVIS Inside Obsidian With Claude Code — The Full Setup From Scratch.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "How to Build a JARVIS Inside Obsidian With Claude Code — The Full Setup From Scratch"
+            }
+          },
+          {
+            "id": "53334a8f9786d2eb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Wiki/ios-app-ai-second-brain.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ios-app-ai-second-brain"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b26e7a714ddbb4a7",
+    "type": "split",
+    "children": [
+      {
+        "id": "6d0dd859a364ba6e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9eb9d8a8647abea1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "578da7b37cb4b4f2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1b215c2f7aaf5cfc",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "234e7bbe5059e4b6",
+    "type": "split",
+    "children": [
+      {
+        "id": "7f27fdc4ea3afd86",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6540392dd822224e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "4ccc4a226ff19197",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "5d50abf0efc793a1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f952a3bed9ba09de",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b9ea0ec0c028c0b9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          },
+          {
+            "id": "a472f5f6033c5637",
+            "type": "leaf",
+            "state": {
+              "type": "agent-client-chat-view",
+              "state": {
+                "initialAgentId": "codex-acp"
+              },
+              "icon": "bot-message-square",
+              "title": "Agent client"
+            }
+          },
+          {
+            "id": "34de45b5304e2d5a",
+            "type": "leaf",
+            "state": {
+              "type": "agent-client-chat-view",
+              "state": {
+                "initialAgentId": "codex-acp"
+              },
+              "icon": "bot-message-square",
+              "title": "Agent client"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian42-brat:BRAT": false,
+      "agent-client:Open agent client": false
+    }
+  },
+  "active": "53334a8f9786d2eb",
+  "lastOpenFiles": [
+    "Reports/kb-report-20260424-topics-last-month.md",
+    "Reports/kb-healthcheck-20260424.md",
+    "Wiki/karpathy-claude-code-guidelines.md",
+    "Wiki/obsidian-brain.md",
+    "Wiki/andrej-karpathy-method-claude-skills-obsidian-explained.md",
+    "Wiki/software-engineering-career-2026.md",
+    "Wiki/aduro-hydro-chemolytic-technology.md",
+    "Wiki/beef-season-2.md",
+    "Wiki/project-hail-mary-film.md",
+    "Wiki/visceral-fat-walking-timeline.md",
+    "Wiki/swift-cross-compilation-linux.md",
+    "Wiki/ios-app-ai-second-brain.md",
+    "Wiki/agent-skills-addyosmani.md",
+    "Wiki/superpowers-plugin-claude-code.md",
+    "Raw/News/Dan Bilzerian Goes OFF on Trump 🔥.md",
+    "Wiki/obsidian-skills-for-claude.md",
+    "Wiki/claude-mem-plugin.md",
+    "Wiki/jarvis-obsidian-claude-code-setup.md",
+    "Wiki/claude-code-obsidian-second-brain.md",
+    "Raw/Swift/Give me a list of topics, with code examples, to ...  Shared Grok Conversation 1.md",
+    "Raw/News/Israel’s Warning to Turkey Raises ALARM.md",
+    "Raw/AI/JuliusBrusseecaveman 🪨 why use many token when few token do trick — Claude Code skill that cuts 65% of tokens by talking like caveman.md",
+    "Raw/AI/Thread by @aiedge_.md",
+    "Clippings/Laura Loomer Is A MONSTER.md",
+    "Raw/Swift/Precise Control Flags over Compiler Warnings – available from Swift 6.1 1.md",
+    "Clippings/Precise Control Flags over Compiler Warnings – available from Swift 6.1.md",
+    "Raw/News",
+    "Untitled.canvas",
+    "Untitled.base",
+    "Untitled 1.canvas",
+    "Raw/WWE",
+    "Swift",
+    "Raw/Health",
+    "Raw/Business",
+    "Raw/Books",
+    "Raw/TV and Movies",
+    "Raw/NBA",
+    "Raw/Swift"
+  ]
+}

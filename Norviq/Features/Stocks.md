@@ -1,0 +1,2 @@
+Under stocks, the user can create a thesis, fundamentals or base prices. These should have a button to share to social media with proper text format for each. Discord, X, StockTwitts. 
+Stocks should have an option to sell the stock and then keep that money on a Cash position. 

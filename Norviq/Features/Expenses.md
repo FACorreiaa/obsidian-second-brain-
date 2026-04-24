@@ -1,0 +1,1 @@
+On my expenses I should be able to copy the current month plan to another, edit current or other months expenses and compare expenses between months. This compare between months should have an option under the expenses and reports screen
